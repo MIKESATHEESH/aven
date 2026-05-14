@@ -1,0 +1,19 @@
+{
+  "name": "AVEN — Crafted for Presence",
+  "short_name": "AVEN",
+  "description": "India's premium luxury streetwear label. Minimal. Bold. AVEN.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "orientation": "portrait",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icons/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Shop Collection", "short_name": "Shop", "url": "/shop" },
+    { "name": "My Account", "short_name": "Account", "url": "/account" }
+  ]
+}
